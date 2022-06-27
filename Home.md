@@ -33,7 +33,7 @@ El 25 de septiembre de 2015, los líderes mundiales adoptaron un conjunto de obj
 9. Industria, innovación e infraestructura
 10. Reducción de las desigualdades
 11. Ciudades y comunidades  sostenibles
-12. Producción y consumo responsable
+12. [Producción y consumo responsable](https://www.un.org/sustainabledevelopment/es/sustainable-consumption-production/)
 13. Acción por el clima
 14. Vida submarina
 15. Vida de ecosistemas terrestes
